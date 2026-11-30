@@ -1,102 +1,634 @@
-
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GLPI | Portfolio</title>
+    <title>Infinite Medical | Portfolio</title>
     <link rel="stylesheet" href="../style.css">
 </head>
+
 <body>
 
-    <header>
-        <nav class="navbar">
-            <a href="../index.html" class="logo">SG<span>.</span></a>
-            <a href="../index.html#projets">← Retour aux réalisations</a>
-        </nav>
+    <header class="navbar project-navbar">
+
+        <div class="navbar-left">
+            <a href="../index.html" class="logo">SG</a>
+
+            <a href="../index.html#projets" class="back-link">
+                ← Retour aux réalisations
+            </a>
+        </div>
+
+        <div class="project-nav-actions">
+            <details class="project-menu">
+                <summary>☰ Sommaire</summary>
+                <nav class="project-summary" aria-label="Sommaire du projet">
+                    <h2>Sommaire</h2>
+
+                    <a href="#contexte">01. Contexte du projet</a>
+                    <a href="#objectifs">02. Objectifs</a>
+                    <a href="#environnement">03. Environnement technique</a>
+                    <a href="#installation">04. Installation du serveur GLPI</a>
+                    <a href="#securisation">05. Sécurisation</a>
+                    <a href="#agent">06. Installation de GLPI Agent</a>
+                    <a href="#inventaire">07. Gestion de l'inventaire</a>
+                    <a href="#nommage">08. Convention de nommage</a>
+                    <a href="#supervision">09. Supervision informatique</a>
+                    <a href="#difficultes">10. Difficultés rencontrées</a>
+                    <a href="#resultats">11. Résultats obtenus</a>
+                    <a href="#competences">12. Compétences mobilisées</a>
+                    <a href="#livrables">13. Livrables</a>
+                    <a href="#bilan">14. Bilan personnel</a>
+                </nav>
+            </details>
+        </div>
     </header>
 
-    <main>
-        <section class="project-detail">
+    <main class="project-page">
 
-            <span class="tag">Réalisation antérieure — OpenClassrooms</span>
+        <div class="project-header">
 
-            <h1>Installation et configuration de GLPI</h1>
+            <span class="tag">OpenClassrooms — Projet scolaire</span>
 
-            <div class="technology-list">
-                <span>Debian</span>
+            <h1>Gestion et supervision d'un parc informatique</h1>
+
+            <p class="project-date">
+                Infinite Medical | Novembre 2026
+            </p>
+
+            <div class="skill-tags">
+                <span>GLPI 12.0.1</span>
+                <span>Debian 13</span>
                 <span>VirtualBox</span>
-                <span>GLPI</span>
+                <span>Apache</span>
+                <span>PHP 8.4</span>
+                <span>MariaDB</span>
                 <span>Windows 10</span>
                 <span>GLPI Agent</span>
+                <span>Nagios</span>
             </div>
 
-            <article class="detail-card">
-                <h2>01. Contexte du projet</h2>
-                <p><!-- Présenter le projet OpenClassrooms --></p>
-            </article>
+        </div>
 
-            <article class="detail-card">
-                <h2>02. Objectifs techniques</h2>
-                <ul>
-                    <li>Installation d'une machine virtuelle Debian</li>
-                    <li>Configuration du réseau</li>
-                    <li>Installation et configuration de GLPI</li>
-                    <li>Déploiement de GLPI Agent sur Windows</li>
-                    <li>Gestion de l'inventaire informatique</li>
-                    <li>Convention de nommage</li>
-                </ul>
-            </article>
+        <!-- SOMMAIRE -->
 
-            <article class="detail-card">
-                <h2>03. Étapes de réalisation</h2>
-                <p><!-- Décrire les étapes effectuées --></p>
-            </article>
+        <div class="project-layout">
 
-            <article class="detail-card">
-                <h2>04. Captures d'écran</h2>
+            <div class="project-body">
 
-                <div class="evidence-grid">
+                <!-- CONTEXTE -->
+
+                <section id="contexte" class="project-section">
+
+                    <h2>01. Contexte du projet</h2>
+
+                    <p>
+                        Dans le cadre de ma formation de technicienne informatique
+                        chez OpenClassrooms, j'ai réalisé un projet pour
+                        l'entreprise fictive Infinite Medical.
+
+                        L'objectif était de centraliser la gestion du parc
+                        informatique grâce à GLPI, d'automatiser l'inventaire
+                        des équipements et d'analyser un dysfonctionnement
+                        signalé par Nagios.
+                    </p>
+
+                </section>
+
+                <!-- OBJECTIFS -->
+
+                <section id="objectifs" class="project-section">
+
+                    <h2>02. Objectifs</h2>
+
+                    <ul>
+                        <li>Installation d'un serveur GLPI.</li>
+                        <li>Déploiement d'un agent d'inventaire.</li>
+                        <li>Recensement des équipements informatiques.</li>
+                        <li>Application d'une convention de nommage.</li>
+                        <li>Analyse d'une alerte de supervision.</li>
+                        <li>Rédaction de procédures techniques.</li>
+                    </ul>
+
+                </section>
+
+                <!-- ENVIRONNEMENT -->
+
+                <section id="environnement" class="project-section">
+
+                    <h2>03. Environnement technique</h2>
+
+                    <div class="architecture">
+
+                        <div class="architecture-card">
+                            <h3>Serveur GLPI</h3>
+                            <p>Debian 13</p>
+                            <p>Apache / PHP 8.4</p>
+                            <p>MariaDB</p>
+                            <p>GLPI 12.0.1</p>
+                        </div>
+
+                        <div class="architecture-link">
+                            ↕
+                            <p>Réseau local — Mode pont</p>
+                        </div>
+
+                        <div class="architecture-card">
+                            <h3>Poste client</h3>
+                            <p>Windows 10 Professionnel</p>
+                            <p>GLPI Agent 1.21</p>
+                            <p>PC-W10-01</p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- INSTALLATION -->
+
+                <section id="installation" class="project-section">
+
+                    <h2>04. Installation du serveur GLPI</h2>
+
+                    <h3>4.1. Création de la machine virtuelle</h3>
+
+                    <p>
+                        J'ai utilisé VirtualBox pour créer une machine virtuelle
+                        destinée à héberger le serveur GLPI. La virtualisation
+                        permet de disposer d'un environnement de test indépendant
+                        sans modifier mon système principal.
+                    </p>
+
+                    <h3>4.2. Installation de Debian 13</h3>
+
+                    <p>
+                        J'ai téléchargé l'image ISO de Debian depuis le site
+                        officiel, puis installé le système d'exploitation sur
+                        la machine virtuelle afin de préparer l'environnement
+                        nécessaire au fonctionnement de GLPI.
+                    </p>
+
+                    <h3>4.3. Configuration du réseau</h3>
+
+                    <p>
+                        J'ai configuré la carte réseau de la machine virtuelle
+                        en mode pont afin qu'elle puisse obtenir une adresse IP
+                        via le serveur DHCP du réseau local.
+
+                        J'ai ensuite effectué des tests de connectivité avec
+                        la commande ping pour vérifier la communication entre
+                        le serveur et mon ordinateur.
+                    </p>
+
+                    <h3>4.4. Installation des composants serveur</h3>
+                    <p>
+                        Afin de préparer l'environnement nécessaire à GLPI,
+                        j'ai installé un serveur web Apache, PHP et un
+                        serveur de base de données MariaDB.
+                    </p>
+                    <ul>
+                        <li>Apache : serveur web.</li>
+                        <li>PHP : exécution de l'application.</li>
+                        <li>MariaDB : stockage des données.</li>
+                    </ul>
+
+                    <h3>4.5. Installation et configuration de GLPI</h3>
+
+                    <p>
+                        Après avoir installé les composants nécessaires,
+                        j'ai déployé GLPI sur le serveur Debian et configuré
+                        sa base de données MariaDB.
+
+                        J'ai ensuite finalisé l'installation depuis l'assistant
+                        web et vérifié le bon fonctionnement de l'application
+                        en accédant à son tableau de bord depuis mon navigateur.
+                    </p>
+
                     <figure>
-                        <img src="../images/glpi.png"
-                             alt="Interface GLPI">
-                        <figcaption>Interface GLPI</figcaption>
+                        <img src="../images/glpi/07-interface-glpi.png" alt="Tableau de bord GLPI opérationnel">
+
+                        <figcaption>
+                            Tableau de bord GLPI après installation.
+                        </figcaption>
+                    </figure>
+
+                </section>
+
+                <!-- SECURISATION -->
+
+                <section id="securisation" class="project-section">
+
+                    <h2>05. Sécurisation de l'installation</h2>
+                    <p>
+                        Après l'installation de GLPI, j'ai effectué plusieurs
+                        vérifications de sécurité afin de limiter les risques
+                        liés à la configuration par défaut de l'application.
+                    </p>
+                    <ul>
+                        <li>Modification des mots de passe par défaut.</li>
+                        <li>Suppression du fichier install.php.</li>
+                        <li>Configuration de la racine web publique.</li>
+                    </ul>
+
+                    <figure>
+                        <img src="../images/glpi/06-securisation.png" alt="Vérification de la sécurisation GLPI">
+
+                        <figcaption>
+                            Contrôle de sécurité après installation.
+                        </figcaption>
+                    </figure>
+
+                    <div class="project-note">
+                        Amélioration envisagée : mise en place du HTTPS
+                        avant une utilisation en production.
+                    </div>
+
+                </section>
+
+                <!-- AGENT -->
+
+                <section id="agent" class="project-section">
+
+                    <h2>06. Installation de GLPI Agent</h2>
+
+                    <h3>6.1. Préparation du poste Windows 10</h3>
+
+                    <p>
+                        J'ai préparé une machine virtuelle sous Windows 10
+                        Professionnel afin de simuler un poste utilisateur
+                        au sein du parc informatique de l'entreprise.
+                        Cette machine permet de tester l'inventaire automatique.
+                    </p>
+
+                    <h3>6.2. Configuration de GLPI Agent</h3>
+
+                    <p>
+                        J'ai installé GLPI Agent 1.21 sur le poste Windows 10.
+                        Lors de l'installation, j'ai renseigné l'adresse du
+                        serveur GLPI afin de permettre la transmission
+                        automatique des informations du poste.
+                    </p>
+
+                    <h3>6.3. Vérification de la remontée</h3>
+                    <p>
+                        Après avoir lancé l'inventaire, j'ai vérifié que
+                        le poste PC-W10-01 apparaissait dans l'interface GLPI.
+
+                        Les informations matérielles et logicielles du poste,
+                        notamment le système d'exploitation, ont été remontées
+                        automatiquement vers le serveur.
+                    </p>
+                    <figure>
+                        <img src="../images/glpi/09-inventaire.png" alt="Fiche ordinateur remontée par GLPI Agent">
+
+                        <figcaption>
+                            Poste PC-W10-01 détecté par GLPI Inventory.
+                        </figcaption>
                     </figure>
 
                     <figure>
-                        <img src="../images/debian.png"
-                             alt="Serveur Debian">
-                        <figcaption>Serveur Debian</figcaption>
+                        <img src="../images/glpi/09-systeme-windows.png" alt="Caractéristiques du système Windows 10">
+
+                        <figcaption>
+                            Windows 10 Professionnel, version 22H2,
+                            architecture 64 bits.
+                        </figcaption>
                     </figure>
+
+                </section>
+
+                <!-- INVENTAIRE -->
+
+                <section id="inventaire" class="project-section">
+
+                    <h2>07. Gestion de l'inventaire</h2>
+
+                    <ul>
+                        <li>13 postes de travail saisis manuellement.</li>
+                        <li>3 serveurs recensés.</li>
+                        <li>6 équipements réseau.</li>
+                        <li>4 périphériques.</li>
+                        <li>1 machine virtuelle inventoriée automatiquement.</li>
+                    </ul>
+
+                    <p>
+                        J'ai utilisé deux méthodes de recensement des équipements :
+                        la saisie manuelle et l'inventaire automatique.
+
+                        La saisie manuelle permet d'enregistrer les équipements
+                        qui ne disposent pas d'un agent d'inventaire.
+                        L'inventaire automatique permet de collecter et
+                        d'actualiser les caractéristiques des postes équipés
+                        de GLPI Agent.
+                    </p>
+
+                </section>
+
+                <!-- NOMMAGE -->
+
+                <section id="nommage" class="project-section">
+
+                    <h2>08. Convention de nommage</h2>
+                    <p>
+                        Afin de faciliter l'identification des équipements du
+                        parc informatique, j'ai utilisé une convention de
+                        nommage basée sur le type de matériel, le service
+                        auquel il appartient et son numéro d'identification.
+
+                        Cette méthode permet d'harmoniser les noms des
+                        équipements et de faciliter leur gestion dans GLPI.
+                    </p>
+                    <div class="naming-example">
+                        <span>PC</span>
+                        <span>ACH</span>
+                        <span>01</span>
+                    </div>
+
+                    <div class="naming-labels">
+                        <span>Type</span>
+                        <span>Service</span>
+                        <span>Numéro</span>
+                    </div>
+
+                    <ul>
+                        <li>PC-ACH-01 : service Achat.</li>
+                        <li>PC-MKT-01 : service Marketing.</li>
+                        <li>PC-IT-01 : service Informatique.</li>
+                        <li>SRV-01 : serveur.</li>
+                        <li>SW-01 : switch.</li>
+                        <li>FW-01 : pare-feu.</li>
+                    </ul>
 
                     <figure>
-                        <img src="../images/inventaire-glpi.png"
-                             alt="Inventaire GLPI">
-                        <figcaption>Inventaire informatique</figcaption>
+                        <img src="../images/glpi/10-nommage.png" alt="Convention de nommage dans GLPI">
+
+                        <figcaption>
+                            Exemples de postes normalisés dans GLPI.
+                        </figcaption>
                     </figure>
-                </div>
-            </article>
 
-            <article class="detail-card">
-                <h2>05. Compétences techniques</h2>
-                <p><!-- Indiquer les compétences réellement pratiquées --></p>
-            </article>
+                </section>
 
-            <article class="detail-card">
-                <h2>06. Bilan personnel</h2>
-                <p><!-- Présenter les apprentissages et les difficultés --></p>
-            </article>
+                <!-- SUPERVISION -->
 
-            <a href="../index.html#projets" class="btn">
-                Retour aux projets
-            </a>
+                <section id="supervision" class="project-section">
 
-        </section>
+                    <h2>09. Supervision informatique</h2>
+
+                    <h3>9.1. Identification du dysfonctionnement</h3>
+                    <p>
+                        Dans le cadre de ce projet, j'ai également analysé
+                        une alerte critique provenant de l'outil de supervision
+                        Nagios.
+
+                        Cette alerte concernait une saturation du disque D:
+                        du serveur SRV-BACKUP, dont le taux d'occupation
+                        atteignait 94 %.
+
+                        J'ai étudié les causes possibles du dysfonctionnement
+                        et proposé des solutions correctives et préventives
+                        dans un rapport technique.
+                    </p>
+                    <div class="alert-card">
+                        <span>ALERTE CRITIQUE — NAGIOS</span>
+                        <h3>SRV-BACKUP — Disque D:</h3>
+                        <strong>94 %</strong>
+                        <p>Taux d'occupation du disque</p>
+
+                        <div class="disk-progress">
+                            <div></div>
+                        </div>
+
+                        <p>51,80 Go disponibles sur 990,90 Go</p>
+                    </div>
+
+                    <figure>
+                        <img src="../images/glpi/11-nagios.png" alt="Alerte critique Nagios">
+
+                        <figcaption>
+                            Alerte de supervision fournie dans le cadre du projet.
+                        </figcaption>
+                    </figure>
+
+                    <h3>9.2. Causes probables</h3>
+
+                    <ul>
+                        <li>Accumulation de données.</li>
+                        <li>Politique de rétention inadaptée.</li>
+                        <li>Capacité de stockage insuffisante.</li>
+                    </ul>
+
+                    <h3>9.3. Solutions correctives proposées</h3>
+
+                    <ul>
+                        <li>Identifier les fichiers volumineux.</li>
+                        <li>Libérer de l'espace après validation.</li>
+                        <li>Vérifier la politique de rétention.</li>
+                        <li>Augmenter la capacité de stockage si nécessaire.</li>
+                    </ul>
+
+                    <h3>9.4. Solutions préventives proposées</h3>
+
+                    <ul>
+                        <li>Configuration de seuils d'alerte anticipés.</li>
+                        <li>Contrôle régulier des sauvegardes.</li>
+                        <li>Suivi de l'évolution du stockage.</li>
+                    </ul>
+
+                </section>
+
+                <!-- DIFFICULTES -->
+
+                <section id="difficultes" class="project-section">
+
+                    <h2>10. Difficultés rencontrées</h2>
+
+                    <h3>Configuration réseau</h3>
+
+                    <p>
+                        J'ai rencontré des difficultés de communication
+                        entre mon ordinateur et le serveur Debian,
+                        notamment à la suite de changements d'adresse IP.
+
+                        Pour identifier l'origine du problème, j'ai vérifié
+                        la configuration réseau de la machine virtuelle,
+                        son adresse IP et sa connectivité à l'aide de
+                        la commande ping.
+                    </p>
+
+                    <h3>Communication entre GLPI et l'agent</h3>
+
+                    <p>
+                        Lors de la configuration de GLPI Agent, j'ai rencontré
+                        des erreurs empêchant la remontée automatique
+                        des informations du poste Windows.
+
+                        J'ai procédé à plusieurs vérifications concernant
+                        la configuration de l'agent, l'accessibilité du
+                        serveur GLPI et le fonctionnement du service.
+
+                        Ces vérifications m'ont finalement permis de
+                        visualiser le poste dans l'inventaire GLPI.
+                    </p>
+
+                </section>
+
+                <!-- RESULTATS -->
+
+                <section id="resultats" class="project-section">
+
+                    <h2>11. Résultats obtenus</h2>
+
+                    <div class="results-grid">
+
+                        <div class="result-card">
+                            <strong>17</strong>
+                            <p>Ordinateurs et serveurs</p>
+                        </div>
+
+                        <div class="result-card">
+                            <strong>6</strong>
+                            <p>Équipements réseau</p>
+                        </div>
+
+                        <div class="result-card">
+                            <strong>4</strong>
+                            <p>Périphériques recensés</p>
+                        </div>
+
+                        <div class="result-card">
+                            <strong>1</strong>
+                            <p>Inventaire automatique</p>
+                        </div>
+
+                    </div>
+
+                    <div class="project-note">
+                        Limites : HTTPS non configuré et application
+                        intégrale de la convention de nommage
+                        non démontrée par les captures disponibles.
+                    </div>
+
+                </section>
+
+                <!-- COMPETENCES -->
+
+                <section id="competences" class="project-section">
+
+                    <h2>12. Compétences mobilisées — BTS SIO</h2>
+
+                    <h3>Gérer le patrimoine informatique</h3>
+
+                    <ul>
+                        <li>Recenser et identifier les ressources numériques.</li>
+                        <li>Exploiter des référentiels, normes et standards.</li>
+                    </ul>
+
+                    <h3>Répondre aux incidents et aux demandes
+                        d'assistance et d'évolution</h3>
+
+                    <ul>
+                        <li>Traiter des demandes concernant les services
+                            réseau et système.</li>
+                    </ul>
+
+                    <h3>Mettre à disposition des utilisateurs
+                        un service informatique</h3>
+
+                    <ul>
+                        <li>Réaliser les tests d'intégration
+                            et d'acceptation d'un service.</li>
+                        <li>Déployer un service.</li>
+                    </ul>
+
+                </section>
+
+                <!-- LIVRABLES -->
+
+                <section id="livrables" class="project-section">
+
+                    <h2>13. Livrables</h2>
+
+                    <div class="download-grid">
+
+                        <a href="../documents/glpi/procedure-glpi.pptx" class="download-card" download>
+
+                            <span>📊</span>
+                            <h3>Procédure GLPI</h3>
+                            <p>Présentation PowerPoint — 19 diapositives</p>
+                            <strong>Télécharger ↓</strong>
+
+                        </a>
+
+                        <a href="../documents/glpi/rapport-technique.odt" class="download-card" download>
+
+                            <span>📄</span>
+                            <h3>Rapport technique</h3>
+                            <p>Analyse des dysfonctionnements</p>
+                            <strong>Télécharger ↓</strong>
+
+                        </a>
+
+                    </div>
+
+                </section>
+
+                <!-- BILAN -->
+
+                <section id="bilan" class="project-section">
+
+                    <h2>14. Bilan personnel</h2>
+
+                    <p>
+                        Ce projet m'a permis de développer mes compétences
+                        en administration système, en virtualisation,
+                        en gestion de parc informatique et en supervision.
+
+                        J'ai également appris à diagnostiquer des problèmes
+                        de connectivité, à déployer un service informatique
+                        et à rédiger une documentation technique.
+
+                        Cette réalisation m'a permis de renforcer mon autonomie,
+                        ma capacité d'analyse et ma méthodologie de résolution
+                        des incidents informatiques.
+
+                        Pour améliorer cette installation, je souhaiterais
+                        notamment mettre en place une connexion HTTPS et
+                        approfondir l'automatisation de la gestion du parc.
+                    </p>
+
+                </section>
+
+            </div>
+        </div>
     </main>
 
-    <footer>
-        <p>© 2026 Sabrine Ghandri — Portfolio BTS SIO SLAM</p>
-    </footer>
-
+    <script>
+        const sections = [...document.querySelectorAll('.project-body .project-section')];
+        const links = [...document.querySelectorAll('.project-summary a')];
+        function updateSummary() {
+            let current = sections[0]?.id;
+            for (const section of sections) {
+                if (section.getBoundingClientRect().top <= 130) current = section.id;
+            }
+            if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 3) current = sections.at(-1)?.id;
+            for (const link of links) {
+                const active = link.hash === '#' + current;
+                link.classList.toggle('active', active);
+                if (active) link.setAttribute('aria-current', 'location');
+                else link.removeAttribute('aria-current');
+            }
+        }
+        window.addEventListener('scroll', updateSummary, { passive: true });
+        window.addEventListener('resize', updateSummary);
+        window.addEventListener('load', updateSummary);
+        updateSummary();
+        const menu = document.querySelector('.project-menu');
+        links.forEach(link => link.addEventListener('click', () => { menu.open = false; }));
+        document.addEventListener('click', event => { if (!menu.contains(event.target)) menu.open = false; });
+        document.addEventListener('keydown', event => { if (event.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); } });
+    </script>
 </body>
+
 </html>
